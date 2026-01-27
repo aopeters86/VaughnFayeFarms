@@ -117,13 +117,33 @@ body, html {
     <img src="images/horses.jpg" class="w3-image" style="width:100%">
     <p><span class="w3-tag">FYI!</span> We offer a full service petting zoo and live music. We cater to families, corpoate events large or small. </p>
     <p><strong>Reserve</strong> petting zoo today, spots fill quickly especially on weekends!</p>
-    <form action="/action_page.php" target="_blank">
+    <!-- <form action="/action_page.php" target="_blank">
       <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name" required name="Name"></p>
       <p><input class="w3-input w3-padding-16 w3-border" type="number" placeholder="How many people" required name="People"></p>
       <p><input class="w3-input w3-padding-16 w3-border" type="datetime-local" placeholder="Date and time" required name="date" value="2020-11-16T20:00"></p>
       <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Message \ Special requirements" required name="Message"></p>
-      <p><button class="w3-button w3-black" type="submit">SEND MESSAGE</button></p>
-    </form>
+      <p><button class="w3-button w3-black" type="submit">BOOK NOW!</button></p>
+    </form> -->
+<p><button class="w3-button w3-black" type="submit"
+  data-cal-link="jpete/30min" 
+    data-cal-namespace="30min" 
+    data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+  >BOOK NOW!</button></p>
+    <!-- Cal element-click embed code begins -->
+<script type="text/javascript">
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+Cal("init", "30min", {origin:"https://app.cal.com"});
+
+  
+  // Important: Please add the following attributes to the element that should trigger the calendar to open upon clicking.
+  // `data-cal-link="jpete/30min"`
+  // data-cal-namespace="30min"
+  // `data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'`
+
+  Cal.ns["30min"]("ui", {"cssVarsPerTheme":{"light":{"cal-brand":"#F0F8FF"},"dark":{"cal-brand":"#F0F8FF"}},"hideEventTypeDetails":false,"layout":"month_view"});
+  </script>
+  <!-- Cal element-click embed code ends -->
+    
   </div>
 </div>
 

@@ -23,16 +23,31 @@ body, html {
 }
 
 .about_bg {
-  /* background image is used with farmname, which orients for screenshot 
-  to be used instead of the image, lettering is placed correctly this way. */
-  /* background-image: url("images/backGroundFB.jpg"); */
-  /* background-image: url("images/useMePic.png"); */
-  height: 65vh; 
-  background-position: center bottom;
-  background-repeat: no-repeat;
-  background-size: cover;
-  margin-top: 0%;
-  overflow-y: hidden;
+   /* position: fixed; */
+    right : 0;
+   width : 25vh;
+   height: 25vh;
+   object-fit: cover;
+    margin: 50px auto;
+    border: red solid 2px;
+}
+
+.about_text{
+   /* position: fixed; */
+   left : 0;
+   width : 25vh;
+   height: 25vh;
+   object-fit: cover;
+    margin: 50px auto;
+    border: red solid 2px;
+}
+
+
+.about_bg img {
+   width: 100%; /* Image takes the full width of its parent container */
+   height: 100%; /* Image takes the full height of its parent container */
+   object-fit: cover; /* This is essential: it makes the image fill the space without stretching, cropping as needed */
+   display: block; /* Removes default bottom margin issues images sometimes have */
 }
 
 /* h1{
@@ -145,3 +160,77 @@ text-align: center;
 /* position:fixed; */
 bottom: 0;
 }
+
+
+
+/* new page css */
+
+/* Core Resets & Base Styles */
+html { box-sizing: border-box; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+*, *:before, *:after { box-sizing: inherit; }
+body { margin: 0; font-family: Verdana, sans-serif; font-size: 15px; line-height: 1.5; }
+html, body { height: 100%; }
+h1, h2, h3, h4, h5, h6 { font-family: "Segoe UI", Arial, sans-serif; font-weight: 400; margin: 10px 0; }
+a { background-color: transparent; color: inherit; text-decoration: none; }
+img { border-style: none; vertical-align: middle; }
+button, input { font: inherit; margin: 0; overflow: visible; }
+
+/* Layout & Grid System */
+.w3-row:after, .w3-row:before, .w3-container:after, .w3-container:before { content: ""; display: table; clear: both; }
+.w3-col { float: left; width: 100%; }
+.w3-col.s3 { width: 24.99999%; }
+.w3-col.s6 { width: 49.99999%; }
+
+/* Containers & Positioning */
+.w3-container { padding: 0.01em 16px; }
+.w3-content { margin-left: auto; margin-right: auto; max-width: 980px; }
+.w3-display-container { position: relative; }
+.w3-display-bottomleft { position: absolute; left: 0; bottom: 0; }
+.w3-display-middle { position: absolute; top: 30%; left: 50%; transform: translate(-50%, -50%); -ms-transform: translate(-50%, -50%); }
+.w3-display-bottomright { position: absolute; right: 0; bottom: 0; }
+.w3-top { position: fixed; width: 100%; z-index: 1; top: 0; }
+.w3-image{max-width:75%;height:auto;display: block; margin-left: auto;margin-right: auto;}img{vertical-align:middle}a{color:inherit}
+  /* Responsive Video Container for Facebook */
+  .video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    max-width: 800px;
+    margin: 20px auto;
+  }
+  .video-container iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border: none;
+  }
+
+/* Styling Elements */
+.w3-black { color: #fff !important; background-color: #000 !important; }
+.w3-sand { color: #000 !important; background-color: #fdf5e6 !important; }
+.w3-light-grey { color: #000 !important; background-color: #f1f1f1 !important; }
+.w3-button { border: none; display: inline-block; padding: 8px 16px; vertical-align: middle; overflow: hidden; text-align: center; cursor: pointer; white-space: nowrap; user-select: none; }
+.w3-button:hover { color: #000 !important; background-color: #ccc !important; }
+.w3-block { display: block; width: 100%; }
+.w3-tag { background-color: #000; color: #fff; display: inline-block; padding-left: 8px; padding-right: 8px; text-align: center; }
+.w3-wide { letter-spacing: 4px; }
+.w3-padding { padding: 8px 16px !important; }
+.w3-padding-16 { padding-top: 16px !important; padding-bottom: 16px !important; }
+.w3-padding-32 { padding-top: 32px !important; padding-bottom: 32px !important; }
+.w3-padding-48 { padding-top: 48px !important; padding-bottom: 48px !important; }
+.w3-padding-64 { padding-top: 64px !important; padding-bottom: 64px !important; }
+.w3-margin-top { margin-top: 16px !important; }
+
+/* Cards, Inputs & Effects */
+.w3-card { box-shadow: 0 2px 5px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12); }
+.w3-input { padding: 8px; display: block; border: none; border-bottom: 1px solid #ccc; width: 100%; }
+.w3-border { border: 1px solid #ccc !important; }
+.w3-leftbar { border-left: 6px solid #ccc !important; }
+.w3-center { text-align: center !important; }
+.w3-grayscale-min { filter: grayscale(50%); }
+.w3-text-white { color: #fff !important; }
+.w3-text-grey { color: #757575 !important; }
+
+/* Responsive Utilities */
+@media (max-width:600px) { .w3-hide-small { display: none !important; } }

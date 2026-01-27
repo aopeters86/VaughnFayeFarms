@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vaughn Faye Farms</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+<style>
+
+    
+body, html {
+  height: 100%;
+  font-family: "Inconsolata", sans-serif;
+}
+
+.bgimg {
+  background-position: center;
+  background-size: cover;
+  background-image: url('images/useMePic.png');
+  /* background-image: url('images/newLandingPic.png'); */
+  min-height: 75%;
+}
+
+.menu {
+  display: none;
+}
+</style>
+</head>
+<body>
+
+<!-- Links (sit on top) -->
+<div class="w3-top">
+  <div class="w3-row w3-padding w3-black">
+    <div class="w3-col s3">
+      <a href="#" class="w3-button w3-block w3-black">HOME</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="#about" class="w3-button w3-block w3-black">ABOUT</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="#music" class="w3-button w3-block w3-black">MUSIC</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="#where" class="w3-button w3-block w3-black">CONTACT</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header with image -->
+<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+  <div class="w3-display-bottomleft w3-center w3-padding-large w3-hide-small">
+    <span class="w3-tag">Open from July to December</span>
+  </div>
+  <div class="w3-display-middle w3-center">
+    <span class="w3-text-white" style="font-size:8vw; white-space:nowrap">Vaughn-Faye Farms</span>
+  </div>
+  <div class="w3-display-bottomright w3-center w3-padding-large">
+    <span class="w3-text-white">Waterman, Il.</span>
+  </div>
+</header>
+
+<!-- Add a background color and large text to the whole page -->
+<div class="w3-sand w3-grayscale w3-large">
+
+<!-- About Container -->
+<div class="w3-container" id="about">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-64"><span class="w3-tag w3-wide">ABOUT VAUGHN FAYE FARMS</span></h5>
+    <p>Vaughn Faye Farms was founded in blabla by Mrs. Leisure, formerly Ms. Something-Or-Other of Waterman and Mr. Farmer Jeffro of Mattoooon in lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <p>In addition to our family petting zoo, we have Mr. Farmer Jeffro's live music, for a real hoe-down!! Boy Howdy!.</p>
+    <div class="w3-panel w3-leftbar w3-light-grey">
+      <p><i>"I would rather be on my farm than be emperor of the world."</i></p>
+      <p> — George Washington.</p>
+    </div>
+    <img src="images/famFB.jpg" style="width:100%;max-width:1000px" class="w3-margin-top">
+    <p><strong>Opening Date:</strong> July 4th</p>
+    <p><strong>Serving:</strong> Western Chicago Suburbs</p>
+  </div>
+</div>
+
+<!-- Menu Container -->
+<!-- <div class="w3-container" id="music">
+  <div class="w3-content" style="max-width:700px">
+ 
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide">THE MUSIC</span></h5>
+  
+   <div class="w3-center w3-padding-32">
+  <h5 class="w3-tag w3-wide">FEATURED SONG</h5>
+  <div class="video-container">
+    <iframe 
+      src="https://www.facebook.com/100083004927192/videos/one-of-jeffs-new-songs-/4609284069295751/"
+      width="560" 
+      height="315" 
+      style="border:none;overflow:hidden" 
+      scrolling="no" 
+      frameborder="0" 
+      allowfullscreen="true" 
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+    </iframe>
+  </div>
+</div>  -->
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net"></script>
+
+<!-- Music Container -->
+<div class="w3-container" id="music">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide">THE MUSIC</span></h5>
+  
+    <div class="w3-center w3-padding-32">
+      <h5 class="w3-tag w3-wide">FEATURED SONG</h5>
+      
+      <!-- Official Facebook Video Player for your link -->
+      <div class="fb-video" 
+           data-href="https://www.facebook.com/100083004927192/videos/one-of-jeffs-new-songs-/4609284069295751/" 
+           data-width="500" 
+           data-show-text="false">
+        <blockquote cite="https://www.facebook.com/100083004927192/videos/one-of-jeffs-new-songs-/4609284069295751/" class="fb-xfbml-parse-ignore">
+          <a href="https://www.facebook.com/100083004927192/videos/one-of-jeffs-new-songs-/4609284069295751/">One of Jeff's new songs</a>
+        </blockquote>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- Contact/Area Container -->
+<div class="w3-container" id="where" style="padding-bottom:32px;">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide">WHERE TO FIND US</span></h5>
+    <p>Find us at some address at some place.</p>
+    <img src="images/horses.jpg" class="w3-image" style="width:100%">
+    <p><span class="w3-tag">FYI!</span> We offer a full service petting zoo and live music. We cater to families, corpoate events large or small. </p>
+    <p><strong>Reserve</strong> petting zoo today, spots fill quickly especially on weekends!</p>
+    <form action="/action_page.php" target="_blank">
+      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name" required name="Name"></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="number" placeholder="How many people" required name="People"></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="datetime-local" placeholder="Date and time" required name="date" value="2020-11-16T20:00"></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Message \ Special requirements" required name="Message"></p>
+      <p><button class="w3-button w3-black" type="submit">SEND MESSAGE</button></p>
+    </form>
+  </div>
+</div>
+
+<!-- End page content -->
+</div>
+
+<!-- Footer -->
+<footer class="w3-center w3-light-grey w3-padding-48 w3-large">
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-text-green">w3.css</a></p>
+</footer>
+
+<script>
+// Tabbed Menu
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < x.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" w3-dark-grey", "");
+  }
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.firstElementChild.className += " w3-dark-grey";
+}
